@@ -1,0 +1,23 @@
+{
+  "name": "template-formulario",
+  "version": "1.0.0",
+  "description": "Template de formulário com Vercel Web Analytics",
+  "main": "index.html",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/dassfi/template-formulario.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/dassfi/template-formulario/issues"
+  },
+  "homepage": "https://github.com/dassfi/template-formulario#readme",
+  "dependencies": {
+    "@vercel/analytics": "^2.0.1"
+  }
+}
