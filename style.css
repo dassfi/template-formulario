@@ -1,0 +1,85 @@
+.cardFormulario {
+  background: #0000006e;
+  width: 400px;
+  height: 220px;
+  margin: 90px 5px 5px 500px;
+  border-radius: 10px;
+  padding: 5px;
+  border: 2px outset #d1d1d1;
+  box-shadow: black -4px 2px 20px 3px;
+}
+.cardFormulario:hover {
+  background: #00000082;
+  width: 400px;
+  height: 220px;
+  margin: 90px 5px 5px 500px;
+  border-radius: 10px;
+  padding: 5px;
+  border: 2px outset #d1d1d1;
+}
+.inputs {
+  width: 350px;
+  height: 140px;
+  margin: 5px 25px 5px 25px;
+  text-align: center;
+}
+.input {
+  width: 300px;
+  height: 30px;
+  border-radius: 10px;
+  border: transparent;
+  margin: 10px 0px 0px 0px;
+  border: 2px outset #d1d1d1;
+  outline: none;
+  background: transparent;
+  color: white;
+}
+input:active {
+  width: 300px;
+  height: 30px;
+  border-radius: 10px;
+  margin: 10px 0px 0px 0px;
+  background-color: transparent;
+  border: 2px outset #c4c4c4;
+  color: #464646;
+}
+.buttonSave {
+  margin: 15px 100px 5px 100px;
+  width: 200px;
+  height: 35px;
+  border-radius: 10px;
+  cursor: pointer;
+  color: white;
+  background: transparent;
+  border: 2px outset #d1d1d1;
+}
+.buttonSave:hover {
+  margin: 15px 100px 5px 100px;
+  width: 200px;
+  height: 35px;
+  border-radius: 10px;
+  cursor: pointer;
+  background: transparent;
+  color: rgb(238, 238, 238);
+  border: 2px outset #c5c5c5;
+}
+
+.Titulo {
+  margin: 0px 0px 0px 635px;
+  text-shadow: grey 2px 1px 0px;
+  color: #dddddd;
+}
+
+.Titulo:hover {
+  color: #cecece;
+}
+.logo {
+  width: 150px; /* Ajuste a largura desejada */
+  height: auto; /* Mantém a proporção */
+}
+body {
+  background: url("./img/backgroundtwo.jpg") no-repeat center center / cover fixed;
+}
+::placeholder{
+  color: white;
+}
